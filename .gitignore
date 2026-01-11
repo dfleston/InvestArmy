@@ -1,0 +1,8 @@
+.env
+.env.example
+Seeds/
+outputs/
+__pycache__/
+*.pyc
+.DS_Store
+list_models.py
